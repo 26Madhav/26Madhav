@@ -1,6 +1,11 @@
 """Generates the SVGs in ./assets for the 26Madhav profile README.
 Run:  python3 build.py
+
+Bump VERSION whenever you change a graphic. Each version gets new filenames
+(header.v5.svg, ...) and README.md is repointed to them, so GitHub's image
+cache can never show a stale copy.
 """
+VERSION = 4
 from __future__ import annotations
 
 import random
@@ -228,6 +233,14 @@ def footer() -> str:
 
 
 if __name__ == "__main__":
-    for name, content in {"header.svg": header(), "about.svg": terminal(), "footer.svg": footer()}.items():
+    import re
+    for old in OUT.glob("*.svg"):
+        old.unlink()
+    for stem, content in {"header": header(), "about": terminal(), "footer": footer()}.items():
+        name = f"{stem}.v{VERSION}.svg"
         (OUT / name).write_text(content, encoding="utf-8")
         print(f"wrote assets/{name}  ({len(content)/1024:.1f} KB)")
+    readme = Path(__file__).parent / "README.md"
+    md = re.sub(r'src="assets/(header|about|footer)[^"]*"', rf'src="assets/\1.v{VERSION}.svg"', readme.read_text())
+    readme.write_text(md)
+    print(f"README.md now points at v{VERSION} images")
