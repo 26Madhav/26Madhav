@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Madhav. Hey, I'm a pre-final year student at IIT Roorkee, interested in quant finance and machine learning. Building something interesting? I'd love to contribute.">
+  <img src="assets/header.svg" width="100%" alt="Madhav Bansal. Hey, I'm a pre-final year student at IIT Roorkee, interested in quant finance and machine learning. Building something interesting? I'd love to contribute.">
 </p>
 
 <p align="center">

@@ -56,8 +56,8 @@ def header() -> str:
 
     # --- left: name + intro
     x0 = 52
-    out.append(text(x0 - 3, 132, "Madhav", 76, INK, SERIF, 500, extra='letter-spacing="-0.5"'))
-    out.append(f'<rect x="{x0}" y="156" width="44" height="2" rx="1" fill="{MAUVE}"/>')
+    out.append(text(x0 - 1, 112, "Madhav Bansal", 42, INK, SERIF, 500))
+    out.append(f'<rect x="{x0}" y="132" width="44" height="2" rx="1" fill="{MAUVE}"/>')
     hl = lambda s: f'<tspan fill="{INK}">{s}</tspan>'
     lines = [
         "Hey, I'm a pre-final year student at IIT Roorkee,",
@@ -65,7 +65,7 @@ def header() -> str:
         "Building something interesting? I'd love to contribute.",
     ]
     for k, ln in enumerate(lines):
-        out.append(text(x0, 204 + k * 28, ln, 17.5, INK2, SANS))
+        out.append(text(x0, 172 + k * 28, ln, 17.5, INK2, SANS))
 
     # --- right: order book whose best queues drive P(ask up)
     px, py, pw, ph = 600, 30, 370, 252
@@ -144,7 +144,7 @@ def header() -> str:
                f'<animate attributeName="width" values="{hold(gws)}" keyTimes="{kt}" dur="{dur}s" '
                f'repeatCount="indefinite"{spline}/></rect>')
 
-    return svg(W, H, "\n".join(out), "Madhav. " + INTRO)
+    return svg(W, H, "\n".join(out), "Madhav Bansal. " + INTRO)
 
 
 # ================================================================ terminal (unchanged, minus me.rule)
