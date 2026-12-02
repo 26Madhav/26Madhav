@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="312" viewBox="0 0 1000 312" role="img" aria-label="Madhav. Hey, I'm a pre-final year student at IIT Roorkee, interested in quant finance and machine learning. Building something interesting? I'd love to contribute.">
+<title>Madhav. Hey, I'm a pre-final year student at IIT Roorkee, interested in quant finance and machine learning. Building something interesting? I'd love to contribute.</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#222225"/><stop offset="1" stop-color="#1b1b1e"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="311" rx="14" fill="url(#bg)" stroke="#37353b"/>
+<text x="49" y="132" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif" font-size="76" fill="#efe9ee" font-weight="500" letter-spacing="-0.5">Madhav</text>
+<rect x="52" y="156" width="44" height="2" rx="1" fill="#c79fbf"/>
+<text x="52" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#bdb4bc" >Hey, I'm a pre-final year student at IIT Roorkee,</text>
+<text x="52" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#bdb4bc" >interested in <tspan fill="#efe9ee">quant finance</tspan> and <tspan fill="#efe9ee">machine learning</tspan>.</text>
+<text x="52" y="260" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#bdb4bc" >Building something interesting? I'd love to contribute.</text>
+<rect x="600" y="30" width="370" height="252" rx="12" fill="#28272b" stroke="#37353b"/>
+<text x="618" y="54" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#857e86" letter-spacing="1.8">ORDER BOOK</text>
+<circle cx="948" cy="50" r="3.5" fill="#c79fbf"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="618" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#857e86" >100.04</text>
+<rect x="696" y="70.5" height="11" rx="2.5" fill="#77727c" fill-opacity="0.55" width="119"><animate attributeName="width" values="119;77;137;68;119" dur="7.1s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+<text x="618" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#857e86" >100.03</text>
+<rect x="696" y="88.5" height="11" rx="2.5" fill="#77727c" fill-opacity="0.55" width="124"><animate attributeName="width" values="124;71;125;68;124" dur="6.7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+<text x="618" y="116" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#857e86" >100.02</text>
+<rect x="696" y="106.5" height="11" rx="2.5" fill="#77727c" fill-opacity="0.55" width="88"><animate attributeName="width" values="88;39;79;128;88" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+<text x="618" y="134" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#857e86" >100.01</text>
+<text x="672" y="134" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#bdb4bc" >z₁</text>
+<rect x="696" y="124.5" height="11" rx="2.5" fill="#a59fa9" width="160"><animate attributeName="width" values="160.0;160.0;120.0;120.0;40.0;40.0;240.0;240.0;160.0" keyTimes="0;0.21;0.25;0.46;0.5;0.71;0.75;0.96;1" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+<line x1="618" x2="952" y1="145" y2="145" stroke="#37353b" stroke-dasharray="2 4"/>
+<text x="618" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#857e86" >100.00</text>
+<text x="672" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#bdb4bc" >z₂</text>
+<rect x="696" y="154.5" height="11" rx="2.5" fill="#c79fbf" width="40"><animate attributeName="width" values="40.0;40.0;120.0;120.0;160.0;160.0;120.0;120.0;40.0" keyTimes="0;0.21;0.25;0.46;0.5;0.71;0.75;0.96;1" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+<text x="618" y="182" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#857e86" >99.99</text>
+<rect x="696" y="172.5" height="11" rx="2.5" fill="#8f6b88" fill-opacity="0.75" width="107"><animate attributeName="width" values="107;122;161;116;107" dur="6.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+<text x="618" y="200" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#857e86" >99.98</text>
+<rect x="696" y="190.5" height="11" rx="2.5" fill="#8f6b88" fill-opacity="0.75" width="197"><animate attributeName="width" values="197;143;240;172;197" dur="5.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+<text x="618" y="218" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#857e86" >99.97</text>
+<rect x="696" y="208.5" height="11" rx="2.5" fill="#8f6b88" fill-opacity="0.75" width="94"><animate attributeName="width" values="94;71;132;56;94" dur="7.3s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+<line x1="618" x2="952" y1="232" y2="232" stroke="#37353b"/>
+<g opacity="1"><text x="618" y="252" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#efe9ee" >z₁=4  z₂=1  <tspan fill="#857e86">→</tspan>  P(ask↑) = <tspan fill="#c79fbf" font-weight="700">0.21</tspan></text><animate attributeName="opacity" values="1;0;0;0;1" keyTimes="0;0.23;0.48;0.73;0.98" dur="12s" calcMode="discrete" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="618" y="252" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#efe9ee" >z₁=3  z₂=3  <tspan fill="#857e86">→</tspan>  P(ask↑) = <tspan fill="#c79fbf" font-weight="700">0.50</tspan></text><animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.23;0.48;0.73;0.98" dur="12s" calcMode="discrete" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="618" y="252" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#efe9ee" >z₁=1  z₂=4  <tspan fill="#857e86">→</tspan>  P(ask↑) = <tspan fill="#c79fbf" font-weight="700">0.79</tspan></text><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.23;0.48;0.73;0.98" dur="12s" calcMode="discrete" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="618" y="252" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#efe9ee" >z₁=6  z₂=3  <tspan fill="#857e86">→</tspan>  P(ask↑) = <tspan fill="#c79fbf" font-weight="700">0.46</tspan></text><animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.23;0.48;0.73;0.98" dur="12s" calcMode="discrete" repeatCount="indefinite"/></g>
+<rect x="618" y="263" width="334" height="4" rx="2" fill="#ffffff" fill-opacity="0.07"/>
+<rect x="618" y="263" height="4" rx="2" fill="#c79fbf" width="70.1"><animate attributeName="width" values="70.1;70.1;167.0;167.0;263.9;263.9;153.6;153.6;70.1" keyTimes="0;0.21;0.25;0.46;0.5;0.71;0.75;0.96;1" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+</svg>
