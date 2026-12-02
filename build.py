@@ -11,7 +11,7 @@ OUT = Path(__file__).parent / "assets"
 OUT.mkdir(exist_ok=True)
 
 # ---------------------------------------------------------------- palette: charcoal + mauve
-BG_TOP, BG_BOT = "#222225", "#1b1b1e"
+BG = "#1f1f22"                           # one solid charcoal
 PANEL = "#28272b"
 LINE = "#37353b"
 INK, INK2, MUTED = "#efe9ee", "#bdb4bc", "#857e86"
@@ -29,12 +29,7 @@ def e(s: str) -> str:
 
 
 def frame(w: int, h: int) -> str:
-    return f"""<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="{BG_TOP}"/><stop offset="1" stop-color="{BG_BOT}"/>
-  </linearGradient>
-</defs>
-<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="14" fill="url(#bg)" stroke="{LINE}"/>"""
+    return f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="14" fill="{BG}" stroke="{LINE}"/>'
 
 
 def svg(w: int, h: int, body: str, label: str) -> str:

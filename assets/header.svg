@@ -1,11 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="312" viewBox="0 0 1000 312" role="img" aria-label="Madhav. Hey, I'm a pre-final year student at IIT Roorkee, interested in quant finance and machine learning. Building something interesting? I'd love to contribute.">
 <title>Madhav. Hey, I'm a pre-final year student at IIT Roorkee, interested in quant finance and machine learning. Building something interesting? I'd love to contribute.</title>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#222225"/><stop offset="1" stop-color="#1b1b1e"/>
-  </linearGradient>
-</defs>
-<rect x="0.5" y="0.5" width="999" height="311" rx="14" fill="url(#bg)" stroke="#37353b"/>
+<rect x="0.5" y="0.5" width="999" height="311" rx="14" fill="#1f1f22" stroke="#37353b"/>
 <text x="49" y="132" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif" font-size="76" fill="#efe9ee" font-weight="500" letter-spacing="-0.5">Madhav</text>
 <rect x="52" y="156" width="44" height="2" rx="1" fill="#c79fbf"/>
 <text x="52" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#bdb4bc" >Hey, I'm a pre-final year student at IIT Roorkee,</text>
