@@ -5,8 +5,9 @@ Bump VERSION whenever you change a graphic. Each version gets new filenames
 (header.v5.svg, ...) and README.md is repointed to them, so GitHub's image
 cache can never show a stale copy.
 """
-VERSION = 4
 from __future__ import annotations
+
+VERSION = 4
 
 import random
 from pathlib import Path
